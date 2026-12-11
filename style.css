@@ -153,9 +153,8 @@ a { color: var(--fg); text-decoration: none; }
 }
 .landing-email a:hover { color: var(--fg-muted); }
 .landing-social { margin-top: 18px; }
-.landing-nav { margin-top: 18px; justify-content: center; }
-.landing-panel { margin-top: 32px; }
-.landing-panel .writing-grid { justify-content: center; text-align: left; }
+.writing-index { min-height: 100vh; padding: 60px; }
+@media (max-width: 800px) { .writing-index { padding: 40px 28px; } }
 
 .landing-quote {
     margin-top: 40px;
