@@ -115,6 +115,7 @@ a { color: var(--fg); text-decoration: none; }
    LANDING (index)
    ============================================= */
 
+.landing .site-nav { margin-bottom: 32px; }
 .landing {
     min-height: 100vh;
     padding: 48px 24px;
@@ -154,7 +155,26 @@ a { color: var(--fg); text-decoration: none; }
 .landing-email a:hover { color: var(--fg-muted); }
 .landing-social { margin-top: 18px; }
 .writing-index { min-height: 100vh; padding: 60px; }
-@media (max-width: 800px) { .writing-index { padding: 40px 28px; } }
+.writing-index .site-nav { margin-bottom: 48px; }
+.writing-index .writing-grid { justify-content: center; }
+.site-nav {
+    display: flex;
+    justify-content: center;
+    gap: 2em;
+    z-index: 1;
+}
+.site-nav a {
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 300;
+    letter-spacing: 0.02em;
+    color: var(--fg-muted);
+    transition: color 0.2s;
+}
+.site-nav a:hover, .site-nav a.active { color: var(--fg); }
+@media (max-width: 800px) {
+    .writing-index { padding: 40px 28px; }
+}
 
 .landing-quote {
     margin-top: 40px;
