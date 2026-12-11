@@ -115,14 +115,26 @@ a { color: var(--fg); text-decoration: none; }
    LANDING (index)
    ============================================= */
 
-.landing .site-nav { margin-bottom: 32px; }
+.site-header {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    column-gap: 24px;
+    margin-bottom: 40px;
+    text-align: left;
+}
+.site-header .landing-name { margin-top: 0; }
+.site-header .site-nav { justify-content: flex-end; }
+.site-header .landing-email { margin-top: 6px; }
+.site-social { margin-top: 28px; text-align: center; }
+.writing-index .site-social { margin-top: 64px; }
 .landing {
     min-height: 100vh;
-    padding: 48px 24px;
+    padding: 60px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
     text-align: center;
 }
 .landing-photo {
@@ -153,9 +165,7 @@ a { color: var(--fg); text-decoration: none; }
     text-decoration-thickness: 1px;
 }
 .landing-email a:hover { color: var(--fg-muted); }
-.landing-social { margin-top: 18px; }
 .writing-index { min-height: 100vh; padding: 60px; }
-.writing-index .site-nav { margin-bottom: 48px; }
 .writing-index .writing-grid { justify-content: center; }
 .site-nav {
     display: flex;
@@ -174,6 +184,7 @@ a { color: var(--fg); text-decoration: none; }
 .site-nav a:hover, .site-nav a.active { color: var(--fg); }
 @media (max-width: 800px) {
     .writing-index { padding: 40px 28px; }
+    .landing { padding: 40px 28px; }
 }
 
 .landing-quote {
